@@ -1,15 +1,5 @@
 
-<div id="lister" style="font-size: large; float: right;">
-    <a href="/show/listing/extensions/extensions" title="List">
-        <i class="btn btn-default tab-btn fa fa-list-alt"></i>
-    </a>
-</div>
-<div id="report_btn" style="font-size: large; float: right;">
-    <a href="/show/report/extensions/extensions_report" title="Report">
-        <i class="btn btn-default tab-btn fa fa-bar-chart-o"></i>
-    </a>
-</div>
-<h2><i class="fa fa-puzzle-piece"></i> <span data-i18n="extensions.clienttab"></span></h2>
+<h2><span data-i18n="extensions.clienttab"></span></h2>
 <div id="extensions-tab_info"></div>
 <div id="extensions-tab"></div>
 

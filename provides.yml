@@ -1,4 +1,3 @@
-icon: fa-puzzle-piece
 client_tabs:
     extensions-tab:
         view: extensions_tab
