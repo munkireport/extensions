@@ -2,6 +2,7 @@ type: scrollbox
 widget_id: extensions-widget
 api_url: /module/extensions/get_scroll_widget/bundle_id
 i18n_title: extensions.clienttab
+i18n_tooltip: extensions.tooltips.extensions
 icon: fa-puzzle-piece
 listing_link: /show/listing/extensions/extensions
 search_key: bundle_id

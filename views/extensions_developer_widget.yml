@@ -2,6 +2,7 @@ type: scrollbox
 widget_id: extensions-developer-widget
 api_url: /module/extensions/get_scroll_widget/developer
 i18n_title: extensions.developer_widget
+i18n_tooltip: extensions.tooltips.developer
 icon: fa-coffee
 listing_link: /show/listing/extensions/extensions
 search_key: developer

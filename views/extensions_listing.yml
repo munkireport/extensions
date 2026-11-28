@@ -1,4 +1,4 @@
-i18n_title: extensions.reporttitle
+i18n_title: extensions.clienttab
 js_link: module/extensions/js/extensions
 not_null_column: bundle_id
 table:
@@ -11,7 +11,7 @@ table:
   - {i18n_header: extensions.name, column: extensions.name}
   - {i18n_header: extensions.bundle_id, column: extensions.bundle_id}
   - {i18n_header: extensions.version, column: extensions.version}
-  - {i18n_header: extensions.state, column: extensions.state, formatter: formatExtensionsState}
+  - {i18n_header: extensions.state, column: extensions.state, formatter: formatExtensionsState, filter: extensions_state_filter}
   - {i18n_header: extensions.developer, column: extensions.developer}
   - {i18n_header: extensions.teamid, column: extensions.teamid}
   - {i18n_header: extensions.path, column: extensions.path}
