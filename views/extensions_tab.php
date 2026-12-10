@@ -1,5 +1,5 @@
 
-<h2><span data-i18n="extensions.clienttab"></span></h2>
+<h2 data-i18n="extensions.clienttab"></h2>
 <div id="extensions-tab_info"></div>
 <div id="extensions-tab"></div>
 

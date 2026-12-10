@@ -1,4 +1,4 @@
-i18n_title: extensions.clienttab
+i18n_title: extensions.reporttitle
 js_link: module/extensions/js/extensions
 not_null_column: bundle_id
 table:
