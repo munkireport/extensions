@@ -4,6 +4,8 @@
 # With much help from frogor
 
 import objc
+sys.path.insert(0, '/usr/local/munkireport')
+
 from Foundation import NSBundle
 from Foundation import NSURL
 
