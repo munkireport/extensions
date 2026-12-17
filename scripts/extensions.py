@@ -4,6 +4,8 @@
 # With much help from frogor
 
 import objc
+sys.path.insert(0, '/usr/local/munkireport')
+
 from Foundation import NSBundle
 from Foundation import NSURL
 
@@ -13,7 +15,6 @@ import json
 import subprocess
 from subprocess import Popen, PIPE
 
-sys.path.insert(0, '/usr/local/munkireport')
 
 from munkilib import FoundationPlist
 

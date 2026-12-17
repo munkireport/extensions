@@ -23,5 +23,11 @@
     "terminated_waiting_to_uninstall_on_reboot": "Terminated Waiting To Uninstall on Reboot",
     "activated_waiting_for_user": "Activated Waiting For User",
     "waiting_for_approval": "Waiting For Approval",
-    "blocked": "Blocked"
+    "blocked": "Blocked",
+    "tooltips": {
+        "developer": "Extension developer and client count.",
+        "state": "Extension state: red blocked/disabled, yellow waiting, green enabled.",
+        "teamid": "Extension Team ID and client count.",
+        "extensions": "Extension bundle ID and client count."
+    }
 }

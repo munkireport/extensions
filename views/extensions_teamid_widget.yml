@@ -2,6 +2,7 @@ type: scrollbox
 widget_id: extensions-teamid-widget
 api_url: /module/extensions/get_scroll_widget/teamid
 i18n_title: extensions.teamid_widget
+i18n_tooltip: extensions.tooltips.teamid
 icon: fa-group
 listing_link: /show/listing/extensions/extensions
 search_key: teamid
