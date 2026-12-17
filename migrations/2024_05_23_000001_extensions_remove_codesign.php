@@ -12,9 +12,13 @@ class ExtensionsRemoveCodesign extends Migration
     {
         $capsule = new Capsule();
         if ($capsule::schema()->hasColumn($this->tableName, 'codesign')){
-            $capsule::schema()->table($this->tableName, function (Blueprint $table) {
-                $table->dropColumn('codesign');
-            });
+            try{
+                $capsule::schema()->table($this->tableName, function (Blueprint $table) {
+                    $table->dropColumn('codesign');
+                });
+            } catch (Exception $e) {
+                ; // This sometimes fails on SQLite databases
+            }
         }
     }
 
